@@ -10,7 +10,7 @@ Download the MyTime.h and MyTime.cc files provided with this assignment. In this
 
 Requirements: 
 
-* Add proper Doxygen documentation to MyTime.h.   ---- in progress
+* Add proper Doxygen documentation to MyTime.h.   ---- done
 
 * Implement all 9 operators without using friends. 
     * The the boolean and arithmetic operators must be changed to members of the MyTime class. Make sure you use const correctly to protect both object from being changed (-½ point each time you miss a const). ---- done
@@ -19,8 +19,8 @@ Requirements:
 * Combine the two constructors into a single constructor by using default arguments. --- done
 
 * Write an application that allows the user to enter two times and an integer. Using these, demonstrate all the math operators and at least one of the boolean operators.  
-    * Clearly prompt the user for the desired input.  
-    * Clearly output the results of the operators (it should be obvious which operation each output is demonstrating).  
+    * Clearly prompt the user for the desired input.  ----done
+    * Clearly output the results of the operators (it should be obvious which operation each output is demonstrating).  ----done
  
 Your final commit message should be along the lines of **"Finished, ready to grade. run-tests"**.  
 
