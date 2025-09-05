@@ -62,7 +62,7 @@ bool MyTime::operator == (const MyTime& t) const{
 bool MyTime::operator < (const MyTime& t) const{
 	return (hours * 60 + minutes) < (t.hours * 60 + t.minutes);
 }
-
+ 
 bool MyTime::operator <= (const MyTime& t) const{
 	return (hours * 60 + minutes) <= (t.hours * 60 + t.minutes);
 }

@@ -74,7 +74,7 @@ class MyTime
 		// @return: the quotient of the time and number
 		MyTime operator / (const int num) const;
 
-		// Bool operators
+		// Bool operators 
 
 		// == operator
 		// @brief: checks if two times are equal

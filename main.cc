@@ -15,7 +15,7 @@ int main(){
     cin >> t2;
     cout << "Enter an integer: ";
     cin >> n;
-    //showing results
+    //showing results 
     cout << t1 << " + " << t2 << " = " << t1 + t2 << endl;
     cout << t1 << " - " << t2 << " = " << t1 - t2 << endl;
     cout << t1 << " * " << n << " = " << t1 * n << endl;

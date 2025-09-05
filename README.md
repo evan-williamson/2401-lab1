@@ -9,7 +9,7 @@ Download the MyTime.h and MyTime.cc files provided with this assignment. In this
 **IMPORTANT NOTE:** If you run make run-tests after freshly cloning the repo, the test cases will pass. This happens because the operators are correctly implemented as friends. You still need to change the operators to members to get full credit for this assignment.
 
 Requirements: 
-
+ 
 * Add proper Doxygen documentation to MyTime.h.   ---- done
 
 * Implement all 9 operators without using friends. 
